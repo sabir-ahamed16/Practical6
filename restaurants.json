@@ -11,18 +11,18 @@
         "location": "Hyderabad"
     },
     {
-        "name": "Pizza Corner",
-        "category": "Fast Food",
-        "location": "Coimbatore"
+        "name": "Casserole",
+        "category": "South Indian",
+        "location": "Vijayawada"
     },
     {
-        "name": "Tasty Bites",
-        "category": "Chinese",
-        "location": "Chennai"
+        "name": "Taj Restraunt",
+        "category": "South Indian",
+        "location": "Vijayawada"
     },
     {
-        "name": "Green Leaf",
-        "category": "Vegetarian",
-        "location": "Madurai"
+        "name": "Zamindar Haus",
+        "category": "South Indian",
+        "location": "Vijayawada"
     }
 ]
