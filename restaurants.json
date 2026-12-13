@@ -1,0 +1,28 @@
+
+[
+    {
+        "name": "Khaleel Bhai Family Restraunt",
+        "category": "South Indian",
+        "location": "Vijayawada"
+    },
+    {
+        "name": "Paradise",
+        "category": "South Indian",
+        "location": "Hyderabad"
+    },
+    {
+        "name": "Pizza Corner",
+        "category": "Fast Food",
+        "location": "Coimbatore"
+    },
+    {
+        "name": "Tasty Bites",
+        "category": "Chinese",
+        "location": "Chennai"
+    },
+    {
+        "name": "Green Leaf",
+        "category": "Vegetarian",
+        "location": "Madurai"
+    }
+]
